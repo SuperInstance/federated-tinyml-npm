@@ -1,6 +1,6 @@
 {
   "name": "@superinstance/federated-tinyml",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "F170/F171/F172 — Federated TinyML for the Vessel Edge. Frozen backbone + 1.3 KB trainable head + FedAvg/Trimmed Mean aggregator. JS port.",
   "main": "index.js",
   "scripts": {
